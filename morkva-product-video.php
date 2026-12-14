@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Morkva Product Video
+ * Plugin Name: morkva Product Video
  * Description: Add an MP4 product video to a product gallery. Nice and simple.
  * Version: 1.0.3
  * Author: MORKVA

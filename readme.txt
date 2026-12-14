@@ -1,4 +1,4 @@
-=== Morkva Product Video ===
+=== morkva Product Video ===
 Contributors: bandido
 Tags: woocommerce, product video, video gallery
 Requires at least: 5.8
@@ -11,7 +11,7 @@ Add an MP4 video to WooCommerce product gallery, make your products stand out. V
 
 == 👉️ Description ==
 
-Morkva Product Video lets you attach an MP4 video to any WooCommerce product - simple, fast, and theme-friendly integration:
+morkva Product Video lets you attach an MP4 video to any WooCommerce product - simple, fast, and theme-friendly integration:
 
 ✅ MP4 video field per product (supports relative or absolute URLs to files hosted on your site).
 
@@ -46,7 +46,7 @@ Demo (second item in product gallery): [Demo product](https://demoglobal.morkva.
 
 1. Upload the plugin folder to /wp-content/plugins/ or install it via Plugins → Add New.
 
-2. Activate Morkva Product Video.
+2. Activate morkva Product Video.
 
 3. Go to Products → Edit any product → Product data → Product Video:
 
