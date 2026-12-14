@@ -1,13 +1,12 @@
 <?php
 /**
- * Plugin Name: Morkva Product Video
+ * Plugin Name: morkva Product Video
  * Description: Add an MP4 product video to a product gallery. Nice and simple.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Author: MORKVA
  * Author URI: https://morkva.co.ua
  * Text Domain: morkva-product-video
  * Domain Path: /languages
- * Tested up to: 7.1
  * WC tested up to: 11.3
  * Requires Plugins: woocommerce
  * License: GPLv2
@@ -15,7 +14,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-define( 'MRKV_PV_VER', '1.0.3' );
+define( 'MRKV_PV_VER', '1.0.4' );
 define( 'MRKV_PV_URL', plugin_dir_url( __FILE__ ) );
 define( 'MRKV_PV_DIR', plugin_dir_path( __FILE__ ) );
 
