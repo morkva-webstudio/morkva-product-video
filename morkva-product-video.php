@@ -9,6 +9,7 @@
  * Domain Path: /languages
  * WC tested up to: 11.3
  * Requires Plugins: woocommerce
+ * Requires PHP: 7.4
  * License: GPLv2
  */
 
